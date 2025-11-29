@@ -1,0 +1,120 @@
+{
+  "bounties": {
+    "bounty-1764410211019-1": {
+      "id": "bounty-1764410211019-1",
+      "title": "Add Dark Mode Feature",
+      "description": "Implement a dark mode feature to improve user experience",
+      "difficulty": "medium",
+      "estimatedTime": "3-5 hours",
+      "status": "completed",
+      "createdAt": "2025-11-29T09:56:51.019Z",
+      "issue": 1,
+      "prNumber": 2,
+      "completedBy": "Copilot",
+      "completedAt": "2025-11-29T11:48:18.883Z",
+      "nftMint": "5JdKr8q9mGjVgpXT4bmaKcKh4ctr99qVn9pZD3WYeLiT"
+    },
+    "bounty-1764417004300-3": {
+      "id": "bounty-1764417004300-3",
+      "title": "Enhance Documentation",
+      "description": "Create detailed documentation for the project, including setup instructions, API endpoints, and usage examples to help new users understand the project.",
+      "difficulty": "easy",
+      "estimatedTime": "1-2 days",
+      "status": "completed",
+      "createdAt": "2025-11-29T11:50:04.300Z",
+      "issue": 3,
+      "prNumber": 4,
+      "completedBy": "Copilot",
+      "completedAt": "2025-11-29T12:14:38.338Z",
+      "nftMint": "GR9NEKTRZsnwMDeStqtfT62APtHd8iV3AZGXtBm9p6k3"
+    }
+  },
+  "repo": {
+    "owner": "AtharvaSachan123",
+    "repo": "Notepad-with-backend",
+    "url": "https://github.com/AtharvaSachan123/Notepad-with-backend"
+  },
+  "lastScan": [
+    {
+      "id": "bounty-1764417004300-1",
+      "title": "Add User Authentication",
+      "description": "Implement user authentication features using JWT or sessions to allow users to create accounts and log in securely.",
+      "difficulty": "hard",
+      "estimatedTime": "3-5 days",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-2",
+      "title": "Improve Code Structure and Organization",
+      "description": "Refactor the existing codebase in index.js to improve modularity and readability by separating concerns into different modules.",
+      "difficulty": "medium",
+      "estimatedTime": "2-4 hours",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-3",
+      "title": "Enhance Documentation",
+      "description": "Create detailed documentation for the project, including setup instructions, API endpoints, and usage examples to help new users understand the project.",
+      "difficulty": "easy",
+      "estimatedTime": "1-2 days",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-4",
+      "title": "Fix Potential Memory Leak in Async Functions",
+      "description": "Review and fix potential memory leaks in the async functions within the project, especially in the node_modules/async library usage.",
+      "difficulty": "medium",
+      "estimatedTime": "2-3 hours",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-5",
+      "title": "Add Unit Tests for Core Features",
+      "description": "Increase test coverage by adding unit tests for core features using a testing framework like Jest or Mocha.",
+      "difficulty": "medium",
+      "estimatedTime": "2-4 days",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-6",
+      "title": "Optimize Performance of File Handling",
+      "description": "Analyze and optimize the performance of file handling operations, particularly in relation to the cheetah.txt and java.txt files.",
+      "difficulty": "medium",
+      "estimatedTime": "2-3 hours",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-7",
+      "title": "Implement Error Handling Middleware",
+      "description": "Create a middleware to handle errors globally in the application to improve user experience and debugging.",
+      "difficulty": "medium",
+      "estimatedTime": "1-2 days",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-8",
+      "title": "Add Configuration for Environment Variables",
+      "description": "Set up a configuration file to manage environment variables for different environments (development, testing, production).",
+      "difficulty": "easy",
+      "estimatedTime": "1-2 hours",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    },
+    {
+      "id": "bounty-1764417004300-9",
+      "title": "Create a Build Process",
+      "description": "Implement a build process using tools like Webpack or Gulp to bundle and optimize assets for production.",
+      "difficulty": "hard",
+      "estimatedTime": "3-5 days",
+      "status": "open",
+      "createdAt": "2025-11-29T11:50:04.300Z"
+    }
+  ]
+}

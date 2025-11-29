@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5af19"/>
+      <stop offset="100%" style="stop-color:#f12711"/>
+    </linearGradient>
+    <linearGradient id="trophy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700"/>
+      <stop offset="50%" style="stop-color:#ffb347"/>
+      <stop offset="100%" style="stop-color:#ffd700"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bg)" rx="20"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="50" cy="50" r="100" fill="#f5af19" opacity="0.1"/>
+  <circle cx="350" cy="350" r="80" fill="#f12711" opacity="0.1"/>
+  
+  <!-- Trophy -->
+  <g transform="translate(200, 180)">
+    <!-- Trophy cup -->
+    <path d="M-60,-80 L60,-80 L50,20 C45,60 -45,60 -50,20 Z" fill="url(#trophy)" stroke="#b8860b" stroke-width="3"/>
+    
+    <!-- Trophy handles -->
+    <ellipse cx="-70" cy="-40" rx="20" ry="30" fill="none" stroke="url(#trophy)" stroke-width="8"/>
+    <ellipse cx="70" cy="-40" rx="20" ry="30" fill="none" stroke="url(#trophy)" stroke-width="8"/>
+    
+    <!-- Trophy base -->
+    <rect x="-25" y="60" width="50" height="15" fill="url(#trophy)" stroke="#b8860b" stroke-width="2"/>
+    <rect x="-40" y="75" width="80" height="12" fill="url(#trophy)" stroke="#b8860b" stroke-width="2"/>
+    <rect x="-50" y="87" width="100" height="15" fill="url(#trophy)" stroke="#b8860b" stroke-width="2" rx="3"/>
+    
+    <!-- Star on trophy -->
+    <polygon points="0,-55 7,-35 28,-35 12,-20 18,0 0,-12 -18,0 -12,-20 -28,-35 -7,-35" fill="#fff" opacity="0.9"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="45" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold">🏆 BOUNTY</text>
+  <text x="200" y="75" text-anchor="middle" fill="url(#gold)" font-family="Arial, sans-serif" font-size="22" font-weight="bold">COMPLETED</text>
+  
+  <!-- Bottom text -->
+  <text x="200" y="340" text-anchor="middle" fill="#888" font-family="Arial, sans-serif" font-size="14">Verified Contribution</text>
+  <text x="200" y="365" text-anchor="middle" fill="#f5af19" font-family="Arial, sans-serif" font-size="16" font-weight="bold">BountyChain</text>
+  
+  <!-- Decorative stars -->
+  <text x="30" y="340" fill="#ffd700" font-size="20">⭐</text>
+  <text x="370" y="340" fill="#ffd700" font-size="20">⭐</text>
+</svg>

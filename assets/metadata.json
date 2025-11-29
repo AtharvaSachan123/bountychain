@@ -1,0 +1,22 @@
+{
+  "name": "BountyChain Reward",
+  "symbol": "BOUNTY",
+  "description": "NFT reward for completing a bounty on BountyChain - AI-powered GitHub bounty system",
+  "image": "https://i.ibb.co/DHvZDQGq/157f4c3c008afc5fe1b1abf9bdf93e71.jpg",
+  "external_url": "https://github.com/AtharvaSachan123/bountychain-cli",
+  "attributes": [
+    { "trait_type": "Type", "value": "Bounty Reward" },
+    { "trait_type": "Platform", "value": "BountyChain" },
+    { "trait_type": "Network", "value": "Solana Devnet" }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://i.ibb.co/DHvZDQGq/157f4c3c008afc5fe1b1abf9bdf93e71.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "creators": []
+  }
+}
