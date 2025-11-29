@@ -122,19 +122,19 @@ export const verifyPRCommand = (program: Command) => {
         const prDiff = await pr.getDiff(prInfo.owner, prInfo.repo, prInfo.prNumber);
         spinner.succeed(`Fetched diff (${prDiff.length} characters)`);
 
-        // Run AI verification (TESTING MODE: Always pass)
+        // Run AI verification
         spinner.start('Running AI verification...');
         spinner.color = 'magenta';
 
-        // TESTING MODE: Always approve PRs for demo purposes
-        spinner.succeed('AI Verification: AUTO-APPROVED (Testing Mode)');
-        console.log(chalk.yellow('\n  🧪 Testing mode enabled - all PRs are auto-approved\n'));
-        
-        const verificationResult = {
-          passed: true,
-          confidence: 0.95,
-          notes: 'Auto-approved for testing/demo purposes'
-        };
+        const verificationResult = await verifyPRSolution(
+          issueDetails.title,
+          issueDetails.body || '',
+          prDetails.title,
+          prDetails.body || '',
+          prDiff
+        );
+
+        spinner.succeed('AI verification complete');
 
         console.log('\n');
         logger.subtitle('Verification Result');
